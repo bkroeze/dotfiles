@@ -1,2 +1,11 @@
-# Dofiles
-To install, in ~/.emacs.d/, run `ln -s <repo-path>/emacs/*el .`
+# Dotfiles
+
+A collection of dot files for my preferred setup.
+
+## Emacs
+
+Emacs custom config.
+
+```bash
+stow emacs
+```

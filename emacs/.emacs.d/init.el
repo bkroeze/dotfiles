@@ -27,7 +27,7 @@
                     :font (cond
                            (is-mac "Monaco-13")
                            (is-windows "Consolas-11")
-                           (is-linux "DejaVu Sans Mono-12")))  ; Adjust sizes/fonts to taste
+                           (is-linux "JetBrainsMono Nerd Font-12")))  ; Adjust sizes/fonts to taste
 
 ;; Disable features that might not work well on Windows/Mac (optional)
 (when (or is-windows is-mac)
